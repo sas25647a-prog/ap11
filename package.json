@@ -1,0 +1,17 @@
+{
+  "name": "11dynamic-vm-server",
+  "version": "1.0.0",
+  "description": "Dynamic script server handling client validation and API triggers",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "crypto-js": "^4.2.0",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
