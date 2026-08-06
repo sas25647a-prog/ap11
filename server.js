@@ -40,7 +40,7 @@ app.get(/^\/vm\d+\.js$/, (req, res) => {
               // ========================================================
               // 📍 PLACE YOUR API 2 URL HERE 👇
               // ========================================================
-              const api2Url = "https://api-22-4uhy.onrender.com/api2"; 
+              const api2Url = "https://api-22c.onrender.com/api2"; 
 
               const response = await fetch(api2Url, {
                 method: "POST",
