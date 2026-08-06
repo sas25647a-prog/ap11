@@ -59,7 +59,7 @@ app.get(/^\/vm\d+\.js$/, (req, res) => {
 
               if (response.ok && data.html) {
                 // Success: Load the fetched HTML from API 2 into the iframe via a Blob URL
-                const iframe = document.getElementById("contentiframe");
+                const iframe = document.getElementById("my-frame");
                 if (iframe) {
                   const blob = new Blob([data.html], { type: "text/html" });
                   iframe.src = URL.createObjectURL(blob);
